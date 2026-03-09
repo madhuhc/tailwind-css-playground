@@ -1,5 +1,7 @@
 # Tailwind Playground
 
+[Live Demo](https://tailwind-css-playground-mu.vercel.app/)
+
 An interactive, open-source playground to master every Tailwind CSS v4.2 utility class — visually.
 
 Learn by doing, not by reading. Every utility class has a live, editable, visual example.
